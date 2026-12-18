@@ -2,6 +2,8 @@ import React from "react";
 import Link from "next/link";
 import { MenuType } from "@/types/type";
 
+// export const dynamic = "force-dynamic";
+
 const getData = async () => {
   const res = await fetch("http://localhost:3000/api/categories", {
     cache: "no-store",

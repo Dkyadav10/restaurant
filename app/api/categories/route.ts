@@ -1,7 +1,5 @@
-import { PrismaClient } from "../../../generated/prisma/client";
 import { NextResponse } from "next/server";
-
-const prisma = new PrismaClient();
+import { prisma } from "@/utils/connect";
 
 export const GET = async () => {
   try {
