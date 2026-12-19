@@ -4,7 +4,7 @@ import { prisma } from "@/utils/connect";
 // FETCH ALL PRODUCTS
 export const GET = async (req: NextRequest) => {
   const { searchParams } = new URL(req.url);
-  const cat = searchParams.get("Cat");
+  const cat = searchParams.get("cat");
   try {
     const products = await prisma.product.findMany({
       where: {
